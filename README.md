@@ -1,6 +1,5 @@
 # 🗺️ Interaktív KSH Statisztikai Térkép
 
-![Alkalmazás pillanatkép](kép.png)
 <img width="1568" height="793" alt="interaktiv_terkep" src="https://github.com/user-attachments/assets/0b6e73d0-b005-4586-81e8-3a4d06b9f237" />
 
 
